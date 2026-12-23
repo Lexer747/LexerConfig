@@ -18,7 +18,7 @@ wsl --install
   * [angry whitespace](https://github.com/jannek/tws)
   * [spell checker](https://github.com/streetsidesoftware/vscode-spell-checker)
   * [git graph](https://github.com/mhutchie/vscode-git-graph)
-  * [comment wrapper](https://github.com/stkb/Rewrap)
+  * [comment wrapper](https://github.com/dnut/rewrap)
   * [powershell linter](https://github.com/PowerShell/vscode-powershell)
   * [git blame](https://github.com/Sertion/vscode-gitblame)
   * [hex editor](https://github.com/microsoft/vscode-hexeditor)
@@ -36,3 +36,5 @@ wsl --install
     * [vscode-go](https://github.com/golang/vscode-go)
   * Bash
     * [shellcheck](https://github.com/vscode-shellcheck/vscode-shellcheck)
+  * Java
+    * [Java Pack](https://github.com/Microsoft/vscode-java-pack.git)
