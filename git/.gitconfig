@@ -22,6 +22,10 @@
   ui = always
 [gpg]
   format = ssh
+[commit]
+	gpgsign = true
+[gpg "ssh"]
+	allowedSignersFile = ~/.config/git/allowed-signers
 [pager]
   # Use `delta`.
   # https://dandavison.github.io/delta/installation.html
